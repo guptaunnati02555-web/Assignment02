@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../StudentClient/StudentClient.csproj" Id="32c9c7a4-7a8c-46e4-9cb2-3118f3a719a8" />
+  <Project Path="../StudentLibrary_02/StudentLibrary_02.csproj" Id="acfaac33-2b29-4136-a56a-a2a5987f654a" />
+  <Project Path="Assignment02.csproj" Id="7ea634e4-6f01-4936-afea-2127adaff5b5" />
+</Solution>
